@@ -90,6 +90,7 @@ import "./brand-strip.css";
 import "./reduced-motion.css";
 import "./customer-help.css";
 import "./product-motion.css";
+import DevartLine from "./DevartLine";
 
 const Store = createContext();
 const ease = [0.23, 1, 0.32, 1];
@@ -1950,6 +1951,7 @@ function Footer() {
           are illustrative; confirm the actual item, price and availability on
           Instagram before ordering. No orders or payments are processed here.
         </p>
+        <div style={{ marginTop: 20, fontSize: 14 }}><DevartLine heart="#ff0033" dot="#6c9ff7" /></div>
       </div>
     </footer>
   );
